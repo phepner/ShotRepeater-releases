@@ -1,9 +1,9 @@
 {
-  "versionCode": 300,
-  "versionName": "2.10.0",
-  "file": "ShotRepeater-2.10.0-Simulator.locked",
-  "size": 132015,
-  "sha256": "c168bbb4e5453374260048c6b2e4563382f09e84efc150a33cdf9978f221ee04",
+  "versionCode": 301,
+  "versionName": "2.10.1",
+  "file": "ShotRepeater-2.10.1-Simulator.locked",
+  "size": 132109,
+  "sha256": "e63c44f825e9b9b6ddb49d537b0f0a96c519cc1e98c61bb6d2f6e3c56273cf4b",
   "iterations": 600000,
-  "notes": "Sites: saved positions are tied to where you took off, with a warning before going to one from another site."
+  "notes": "Deleting a position now asks once with two large buttons. No typing."
 }
