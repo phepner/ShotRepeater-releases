@@ -1,0 +1,9 @@
+{
+  "versionCode": 290,
+  "versionName": "2.9.0",
+  "file": "ShotRepeater-2.9.0-Simulator.locked",
+  "size": 126619,
+  "sha256": "aac86f4fc7e953ad97a0c6c9367cc5c4f8758860903af38fa2105cf8f377488d",
+  "iterations": 600000,
+  "notes": "Adds Check for updates."
+}
