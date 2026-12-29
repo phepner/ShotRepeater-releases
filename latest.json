@@ -1,9 +1,9 @@
 {
-  "versionCode": 301,
-  "versionName": "2.10.1",
-  "file": "ShotRepeater-2.10.1-Simulator.locked",
-  "size": 132109,
-  "sha256": "e63c44f825e9b9b6ddb49d537b0f0a96c519cc1e98c61bb6d2f6e3c56273cf4b",
+  "versionCode": 302,
+  "versionName": "2.10.2",
+  "file": "ShotRepeater-2.10.2-Simulator.locked",
+  "size": 132186,
+  "sha256": "b8bfb957977cba0f59291c2317556b829a2e5204451f7dd61dd4f4af60ea2ba8",
   "iterations": 600000,
-  "notes": "Deleting a position now asks once with two large buttons. No typing."
+  "notes": "Typing a name now replaces the suggested one."
 }
