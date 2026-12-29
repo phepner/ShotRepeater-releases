@@ -1,9 +1,9 @@
 {
-  "versionCode": 291,
-  "versionName": "2.9.1",
-  "file": "ShotRepeater-2.9.1-Simulator.locked",
-  "size": 126618,
-  "sha256": "fa66a248e95aeb2b813c1e0a822bb32ad5610bd5933a488504b1ce6f279a5b94",
+  "versionCode": 300,
+  "versionName": "2.10.0",
+  "file": "ShotRepeater-2.10.0-Simulator.locked",
+  "size": 132015,
+  "sha256": "c168bbb4e5453374260048c6b2e4563382f09e84efc150a33cdf9978f221ee04",
   "iterations": 600000,
-  "notes": "A small test update. Nothing else has changed."
+  "notes": "Sites: saved positions are tied to where you took off, with a warning before going to one from another site."
 }
